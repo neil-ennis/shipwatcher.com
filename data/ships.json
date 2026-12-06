@@ -290,5 +290,37 @@
     "line": "Princess Cruises",
     "camera_url": "https://www.princess.com/webcam/sun_bridge.jpg",
     "identity_note": "This camera now shows the new Sun Princess, launched in 2024. The earlier ship of this name left Princess in 2020."
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "viking-libra",
+    "name": "Viking Libra",
+    "line": "Viking",
+    "camera_url": "https://panodata.panomax.com/cams/14445/preview_og.jpg",
+    "camera_page_url": "https://viking.panomax.com/libra"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "viking-mississippi",
+    "name": "Viking Mississippi",
+    "line": "Viking",
+    "camera_url": "https://panodata.panomax.com/cams/10868/preview_og.jpg",
+    "camera_page_url": "https://viking.panomax.com/mississippi"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "viking-star",
+    "name": "Viking Star",
+    "line": "Viking",
+    "camera_url": "https://panodata.panomax.com/cams/1298/preview_og.jpg",
+    "camera_page_url": "https://viking.panomax.com/star"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "viking-vela",
+    "name": "Viking Vela",
+    "line": "Viking",
+    "camera_url": "https://panodata.panomax.com/cams/8960/preview_og.jpg",
+    "camera_page_url": "https://viking.panomax.com/vela"
   }
 ]

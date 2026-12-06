@@ -1,5 +1,15 @@
 # Ship catalog review — 16 October 2026
 
+## Update — 7 December 2026
+
+Added [Viking Libra](https://viking.panomax.com/libra),
+[Viking Mississippi](https://viking.panomax.com/mississippi),
+[Viking Star](https://viking.panomax.com/star) and
+[Viking Vela](https://viking.panomax.com/vela). The named Panomax viewers
+identified four distinct JPEG feeds. All four images loaded with the
+ShipWatcher referrer. Libra, Mississippi and Star had recent frames.
+Vela served an older frame during the publication check.
+
 ## Update — 27 November 2026
 
 Added [MS EUROPA 2](https://hlkf.panomax.com/ms-europa2),
