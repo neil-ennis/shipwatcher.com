@@ -322,5 +322,21 @@
     "line": "Viking",
     "camera_url": "https://panodata.panomax.com/cams/8960/preview_og.jpg",
     "camera_page_url": "https://viking.panomax.com/vela"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "costa-smeralda",
+    "name": "Costa Smeralda",
+    "line": "Costa Cruises",
+    "camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_ME_1.jpg",
+    "aft_camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_ME_2.jpg"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "costa-toscana",
+    "name": "Costa Toscana",
+    "line": "Costa Cruises",
+    "camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_TO_1.jpg",
+    "aft_camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_TO_2.jpg"
   }
 ]

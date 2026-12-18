@@ -16,7 +16,7 @@ if sys.argv[1:] not in ([], ["--site"]):
     raise SystemExit("Usage: python build.py [--site]")
 OUTPUT = ROOT / ("site" if "--site" in sys.argv[1:] else "dist")
 SHIPS = json.loads((ROOT / "data" / "ships.json").read_text(encoding="utf-8"))
-ALL_LINES = ("Princess Cruises", "Viking", "Explora Journeys", "Hapag-Lloyd Cruises", "P&O Australia", "Cunard Line")
+ALL_LINES = ("Princess Cruises", "Viking", "Explora Journeys", "Hapag-Lloyd Cruises", "Costa Cruises", "P&O Australia", "Cunard Line")
 ACTIVE_SHIPS = [ship for ship in SHIPS if ship.get("active", True)]
 LINES = tuple(line for line in ALL_LINES if any(ship["line"] == line for ship in ACTIVE_SHIPS))
 QUOTES = json.loads((ROOT / "data" / "quotes.json").read_text(encoding="utf-8"))
@@ -42,10 +42,11 @@ def validate() -> None:
         url = urlsplit(ship["camera_url"])
         if url.scheme != "https" or not url.hostname:
             raise ValueError(f"Camera URL must use HTTPS for {slug}")
-        if ship.get("camera_page_url"):
-            page_url = urlsplit(ship["camera_page_url"])
-            if page_url.scheme != "https" or not page_url.hostname:
-                raise ValueError(f"Camera page URL must use HTTPS for {slug}")
+        for field in ("camera_page_url", "aft_camera_url"):
+            if ship.get(field):
+                optional_url = urlsplit(ship[field])
+                if optional_url.scheme != "https" or not optional_url.hostname:
+                    raise ValueError(f"{field} must use HTTPS for {slug}")
         slugs.add(slug)
         if not ship.get("active", True) and not ship.get("current_name"):
             raise ValueError(f"Historical ship needs a current name: {slug}")
@@ -195,6 +196,10 @@ def ship_page(ship: dict, index: int) -> str:
     source_url = ship.get("camera_page_url", ship["camera_url"])
     source_label = "Open live panorama" if live_camera else "Open source image"
     camera_label = "Live camera preview" if live_camera else "Camera image"
+    aft_link = ""
+    if aft_camera_url := ship.get("aft_camera_url"):
+        camera_label = "Bow camera"
+        aft_link = f'<a class="text-button" href="{esc(aft_camera_url)}" target="_blank" rel="noopener noreferrer">Open aft camera ↗</a>'
     camera_note = (
         "Panomax supplies this preview. Open the live panorama for the interactive view."
         if live_camera else f"Provided by {ship['line']}. Availability can change."
@@ -209,7 +214,7 @@ def ship_page(ship: dict, index: int) -> str:
       <div class="detail-heading"><div><span class="section-label dark"><span class="label-line"></span> {esc(ship['line'])}</span><h1>{esc(ship['name'])}</h1><p>A ship's-eye view from an external camera.</p></div><a class="back-link" href="/">← Back to the fleet</a></div>
       <div class="detail-grid"><section class="camera-panel" aria-label="{esc(ship['name'])} camera">
         {camera_frame(ship, detail=True)}
-        <div class="camera-controls"><div><span class="panel-kicker">{camera_label}</span><p>{esc(camera_note)}</p></div><div class="control-actions"><button type="button" class="text-button" data-camera-refresh>↻ Refresh image</button><a class="text-button" href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">{source_label} ↗</a></div></div>
+        <div class="camera-controls"><div><span class="panel-kicker">{camera_label}</span><p>{esc(camera_note)}</p></div><div class="control-actions"><button type="button" class="text-button" data-camera-refresh>↻ Refresh image</button><a class="text-button" href="{esc(source_url)}" target="_blank" rel="noopener noreferrer">{source_label} ↗</a>{aft_link}</div></div>
       </section><aside class="detail-aside"><span class="aside-number">{index + 1:02d} / {len(ACTIVE_SHIPS):02d}</span><h2>Watching the<br>waterline.</h2><p>{esc(aside_note)}</p><div class="aside-rule"></div><span class="eyebrow">Up next</span><a class="next-ship" href="/{esc(next_ship['slug'])}/">{esc(next_ship['name'])} <span aria-hidden="true">↗</span></a></aside></div>
       {f'<p class="identity-note">{esc(ship["identity_note"])}</p>' if ship.get('identity_note') else ''}
     </div>"""

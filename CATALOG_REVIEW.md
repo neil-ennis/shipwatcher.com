@@ -1,5 +1,14 @@
 # Ship catalog review — 16 October 2026
 
+## Update — 18 December 2026
+
+Added [Costa Smeralda](https://www.costacruises.com/fleet/smeralda/webcam.html)
+and [Costa Toscana](https://www.costacruises.com/fleet/toscana/webcam.html)
+under Costa Cruises. The tiles and ship pages show the bow cameras, and the
+ship pages link to the aft cameras. Costa's viewer labels and recent capture
+times matched all four public JPEG feeds. The feeds are periodically refreshed
+stills from Costa Cruises.
+
 ## Update — 7 December 2026
 
 Added [Viking Libra](https://viking.panomax.com/libra),
