@@ -1,5 +1,14 @@
 # Ship catalog review — 16 October 2026
 
+## Update — 25 December 2026
+
+Added [Costa Diadema](https://www.costacruises.com/fleet/diadema/webcam.html),
+[Costa Fascinosa](https://www.costacruises.com/fleet/fascinosa/webcam.html) and
+[Costa Pacifica](https://www.costacruises.com/fleet/pacifica/webcam.html) under
+Costa Cruises. Their bow stills appear on the tiles and ship pages, which also
+link to their aft cameras. All six JPEG feeds were verified against the
+operator's labels and recent capture times.
+
 ## Update — 18 December 2026
 
 Added [Costa Smeralda](https://www.costacruises.com/fleet/smeralda/webcam.html)

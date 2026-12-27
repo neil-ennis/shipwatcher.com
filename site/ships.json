@@ -338,5 +338,29 @@
     "line": "Costa Cruises",
     "camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_TO_1.jpg",
     "aft_camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_TO_2.jpg"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "costa-diadema",
+    "name": "Costa Diadema",
+    "line": "Costa Cruises",
+    "camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_DI_1.jpg",
+    "aft_camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_DI_2.jpg"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "costa-fascinosa",
+    "name": "Costa Fascinosa",
+    "line": "Costa Cruises",
+    "camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_FS_1.jpg",
+    "aft_camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_FS_2.jpg"
+  },
+  {
+    "legacy_post_id": null,
+    "slug": "costa-pacifica",
+    "name": "Costa Pacifica",
+    "line": "Costa Cruises",
+    "camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_PA_1.jpg",
+    "aft_camera_url": "https://webcams.costa.it/Infocruise/GetImage.aspx?imgType=webcam&imgName=WebCam_PA_2.jpg"
   }
 ]
